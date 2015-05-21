@@ -2,7 +2,7 @@
 * Doug Ilijev and Cole Stewart
 * Dr. Don Batory
 * The University of Texas at Austin
-* For HgDB beta 0.6.3, last updated 2015-05-14
+* For HgDB beta 0.6.3, last updated 2015-05-19
 * https://github.com/mercurydb/mercurydb
 
 ---
